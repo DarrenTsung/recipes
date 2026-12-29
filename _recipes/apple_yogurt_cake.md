@@ -12,8 +12,8 @@ Bake: 350°F, 25–30 min. Mixing steps and pan size inferred (small batch, fits
 ### Wet:
 
 - 122g whole milk plain yogurt
-- 40g maple syrup
-- 28g unsalted butter, melted and slightly cooled
+- 30g maple syrup
+- 20g unsalted butter, melted and slightly cooled
 - 50g egg (1 large), lightly beaten
 - 5g (1 tsp) pure vanilla extract
 - 7g (½ tbsp) apple cider vinegar
