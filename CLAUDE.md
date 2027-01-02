@@ -22,7 +22,7 @@ bundle exec jekyll serve
 - Site design is custom (the `minima` theme is still set but its layouts are overridden): `_layouts/default.html`, `home.html`, `page.html` (recipe pages), `_includes/recipe-item.html`, `assets/css/site.css`, `assets/js/site.js` (search, category filter, tap-to-check ingredients/steps, screen kept awake on recipe pages, light/dark toggle saved in localStorage). Recipe pages split content on `##` headings into sections (a `## Notes` section always renders just above Ingredients; put servings and other remarks there rather than as loose text under the title); `## Ingredients` and `## Instructions` get the checklist behavior, so keep those heading names.
 - **Portion scaling:** recipe pages get a −/+ picker under Ingredients (in `site.js`). Set `yield: 4` (and optionally `yield_unit: bagels`, default `servings`) in front matter when the recipe states a yield; without it the picker scales the batch (1×). It scales the amount at the start of each ingredient line, amounts in parentheses on that line (not a package size right after a count, e.g. `1 (14.5 oz) can`), and amounts with a weight/volume unit in Instructions. Items under a `### Per bowl:` heading don't scale. To stop one line scaling, start it with `{:.no-scale}` (e.g. `- {:.no-scale} ½ chicken stock ...`).
 - **Baking in grams:** Breakfast & Baking recipes lead with grams and keep the original volume in parentheses, e.g. `8g (2 tsp) baking powder`.
-- CLAUDE.md and README.md are excluded from the built site via `_config.yml`.
+- AGENTS.md, CLAUDE.md and README.md are excluded from the built site via `_config.yml`.
 
 ## Adding a Recipe
 
@@ -61,7 +61,7 @@ Consistency rules (the layout depends on them):
 - **Terse and practical.** No prose, no backstory, no filler. Just the recipe.
 - **Personal notes are parenthetical asides**, not full sentences (e.g., "that's an 8 on my induction stove-top").
 - **Ingredients are brief:** `1 fillet baked salmon, flaked into bite-size pieces` — not "Take one fillet of baked salmon and flake it..."
-- **Measurements:** mix of metric and imperial is fine. Include gram weights where precision matters (e.g., `50g oyster sauce`). Mention specific brands/products when relevant.
+- **Measurements:** Include an approximate gram weight for every ingredient where practical, including liquids and produce. Keep the original volume or count alongside it (e.g., `¼ cup honey (~85g)`, `1 green onion (~15g)`). Skip estimates for unmeasured amounts like salt to taste. Mention specific brands/products when relevant.
 - **Cross-link other recipes** using Jekyll-relative paths: `[baked salmon](/baked_salmon)`.
 - **Sub-sections in ingredients** use `###` headings in sentence case without "For" (e.g., `### Dashi:`, `### Per bowl:`).
 

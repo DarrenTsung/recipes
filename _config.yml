@@ -4,6 +4,7 @@ theme: minima
 
 # Exclude files from the site
 exclude:
+  - AGENTS.md
   - CLAUDE.md
   - README.md
   - Gemfile
